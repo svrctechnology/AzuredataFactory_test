@@ -1,0 +1,16 @@
+{
+	"name": "ADFSVRCQA",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7464785b-a829-4d51-aa02-a467f2bf1d7d",
+		"tenantId": "c1e4e1b3-3da4-4ca9-a5e8-2bab922ad46c"
+	}
+}
